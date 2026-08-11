@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot AI – Placement & Career Intelligence System",
+  "description": "Intelligent Placement Prediction, AI Resume Analyzer, Job Matcher, Mock Interviewer & Career Recommendation System for B.Tech students and Placement Officers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
